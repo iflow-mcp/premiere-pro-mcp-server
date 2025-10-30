@@ -1,9 +1,12 @@
 {
-  "name": "premiere-mcp-server",
+  "name": "@iflow-mcp/premiere-pro-mcp-server",
   "version": "1.0.0",
   "description": "MCP Server for Premiere Pro",
   "main": "mcp-server.js",
   "type": "module",
+  "bin": {
+    "premiere-pro-mcp-server": "./mcp-server.js"
+  },
   "scripts": {
     "start": "node server.cjs",
     "mcp": "node mcp-server.js"

@@ -37,3 +37,38 @@ server.cjs
 
 # Ignore by default, remove if you want to commit your lockfile
 # .package-lock.json
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.npm
+.eslintcache
+.node_repl_history
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
